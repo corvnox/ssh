@@ -1,0 +1,26 @@
+[package]
+name = "corvnox-ssh"
+description = "Optional external SSH session manager add-on for Corvnox"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.100"
+license = "GPL-3.0-or-later"
+repository = "https://github.com/corvnox/ssh"
+
+[lib]
+name = "corvnox_ssh"
+path = "src/lib.rs"
+
+[[bin]]
+name = "corvnox-ssh"
+path = "src/main.rs"
+
+[dependencies]
+serde = { version = "=1.0.230", features = ["derive"] }
+toml = "=1.2.3"
+
+[lints.rust]
+unsafe_code = "forbid"
+
+[lints.clippy]
+all = { level = "warn", priority = -1 }
